@@ -1,6 +1,6 @@
 # Module #: 'Week 1: What is Cybersecurity?'
 Lecture Slides: [Link](https://docs.google.com/presentation/d/10TuSUonL3BQAZp0d2XJHXsVqaVCyw7zJdFYZIuZM49c/edit?slide=id.g37103cba2aa_0_7#slide=id.g37103cba2aa_0_7)
-Date: 8/25 - 2/29
+Date: 8/25 - 8/29
 
 
 
