@@ -4,7 +4,7 @@ Date: 9/8 - 9/12
 
 
 
-## Vocab --
+## Vocab
 ### Threats
 - A potential for harm or damage by a circumstance, event, or action
 ### Types of Threats
